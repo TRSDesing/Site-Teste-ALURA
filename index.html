@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <title>Murder Drones</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Estilo extra para o menu de acessibilidade */
+    .menu-acessibilidade {
+      position: relative;
+      margin-left: 20px;
+    }
+    .opcoes-acessibilidade {
+      display: none;
+      position: absolute;
+      top: 45px;
+      right: 0;
+      background: #1a1a1a;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #00f2ff;
+      z-index: 1000;
+    }
+    .opcoes-acessibilidade button {
+      margin: 5px;
+    }
+    .alto-contraste {
+      background: #000 !important;
+      color: #fff !important;
+    }
+  </style>
+</head>
+
+<body class="bg-dark text-light">
+  <header class="p-4 border-bottom border-primary">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="https://preview.redd.it/i-just-realized-that-the-absolute-solver-symbol-looks-like-v0-llwoyguvsr4c1.png?width=512&format=png&auto=webp&s=6492cdef62faae94f45f6586ec549f0ab4e7f6ca" 
+           class="nav-img" alt="Logo Murder Drones" loading="lazy" width="100" height="90">
+      <ul class="nav mt-3">
+        <li class="nav-item"><a class="nav-link text-light" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Menu de acessibilidade -->
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-primary fw-bold">
+          <i class="bi bi-universal-access-circle"></i> Acessibilidade
+        </button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade">
+          <button id="aumentar-fonte" class="btn btn-outline-light btn-sm" aria-label="Aumentar fonte">A+</button>
+          <button id="diminuir-fonte" class="btn btn-outline-light btn-sm" aria-label="Diminuir fonte">A-</button>
+          <button id="alternar-contraste" class="btn btn-outline-warning btn-sm" aria-label="Alternar contraste">
+            <i class="bi bi-shadows"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="my-5 text-center">
+      <h1 class="display-4 fw-bold text-primary">Bem-vindo ao universo de Murder Drones</h1>
+      <p class="lead text-light">Uma história sombria de máquinas, sobrevivência e identidade.</p>
+      <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/acc8061e-dc79-4a37-93db-5c6e2a9b8de2/dh2sd3q-c10982f2-fde9-45a8-9089-84635852d26e.jpg/v1/fill/w_1280,h_427,q_75,strp/murder_drones_episode_7_banner_by_yusaku_ikeda_dh2sd3q-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDI3IiwicGF0aCI6IlwvZlwvYWNjODA2MWUtZGM3OS00YTM3LTkzZGItNWM2ZTJhOWI4ZGUyXC9kaDJzZDNxLWMxMDk4MmYyLWZkZTktNDVhOC05MDg5LTg0NjM1ODUyZDI2ZS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19._2qxqp9xYx8Aa-lxwHdBY0CBJkvmEtgLXtLrgdlgATY" 
+           class="img-fluid rounded-4 shadow-lg my-4" alt="Imagem temática Murder Drones" loading="lazy">
+      <a href="#sobre" class="btn btn-primary btn-lg rounded-pill fw-semibold">Explorar</a>
+    </section>
+
+    <!--Sobre Murder Drones -->
+    <section id="sobre" class="my-5 pt-5">
+      <div class="row align-items-center">
+        <div class="col-md-5 text-center">
+          <img src="https://static.wikia.nocookie.net/c0d0ffff-34c1-4b3d-9260-8c713517c3e9" class="rounded-4 shadow-lg img-fluid" alt="Personagem Uzi Murder Drones" loading="lazy">
+        </div>
+        <div class="col-md-7">
+          <h2 class="text-primary">O que é Murder Drones?</h2>
+          <p>
+            <strong>Murder Drones</strong> é uma série animada criada pelo canal <em>GLITCH</em>. 
+            Ambientada em um futuro gelado e distópico, a trama mostra drones assassinos enviados para exterminar trabalhadores robôs rebeldes.
+            Entre ação, humor sombrio e reflexões existenciais, a série explora temas de identidade, consciência e sobrevivência.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="my-5">
+      <h2 class="text-center text-primary">Galeria</h2>
+      <div class="container p-3 mt-3">
+        <div class="row justify-content-center">
+          <div class="col-md-4 mb-4">
+            <img src="https://m.media-amazon.com/images/M/MV5BZDc4MzAxZDktMzk4NC00NTIzLTg2MjMtOTAzNDZjYWJkOTc0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" class="img-fluid rounded-4 shadow-lg" alt="Cena 1 Murder Drones" loading="lazy">
+          </div>
+          <div class="col-md-4 mb-4">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.lg6yxhuKzOjmPwUgijrqlwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded-4 shadow-lg" alt="Cena 2 Murder Drones" loading="lazy">
+          </div>
+          <div class="col-md-4 mb-4">
+            <img src="https://i.ytimg.com/vi/tAh67F9azNU/maxresdefault.jpg" class="img-fluid rounded-4 shadow-lg" alt="Cena 3 Murder Drones" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="my-5">
+      <div class="container p-5 d-flex justify-content-center bg-secondary bg-opacity-10 rounded-4 shadow-lg">
+        <div class="col-md-8 col-lg-10">
+          <h2 class="mb-3 text-primary">Entre em contato</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                placeholder="Digite seu nome completo">
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                placeholder="Digite seu email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="text-center p-3 mt-5 border-top border-secondary">
+    <p class="fst-italic">Siga-nos:</p>
+    <i class="bi bi-instagram fs-3 mx-2" href="#inicio"></i>
+    <i class="bi bi-linkedin fs-3 mx-2"></i>
+    <p class="mt-3">Desenvolvido por T.R.S</p>
+  </footer>
+
+  <script>
+    // Script do menu de acessibilidade
+    const botaoMenu = document.getElementById("botao-acessibilidade");
+    const opcoes = document.getElementById("opcoes-acessibilidade");
+    const aumentarFonte = document.getElementById("aumentar-fonte");
+    const diminuirFonte = document.getElementById("diminuir-fonte");
+    const alternarContraste = document.getElementById("alternar-contraste");
+
+    let fonteAtual = 100;
+
+    botaoMenu.addEventListener("click", () => {
+      opcoes.style.display = opcoes.style.display === "block" ? "none" : "block";
+    });
+
+    aumentarFonte.addEventListener("click", () => {
+      fonteAtual += 10;
+      document.body.style.fontSize = fonteAtual + "%";
+    });
+
+    diminuirFonte.addEventListener("click", () => {
+      fonteAtual -= 10;
+      document.body.style.fontSize = fonteAtual + "%";
+    });
+
+    alternarContraste.addEventListener("click", () => {
+      document.body.classList.toggle("alto-contraste");
+    });
+  </script>
+</body>
+</html>
